@@ -1,8 +1,5 @@
-
-
-# **PROJECT REQUIREMENTS**
-
 ### **Software requirements:**
+***
 1. [Arduino IDE](https://www.arduino.cc/en/software)
     >*Needed to upload the code ".ino" to the arduino ROM*
 
@@ -24,7 +21,9 @@
     >*USB driver so your system recognizes the Arduino clone board, let's say i have found this the hard way as apparetly the majority of cloned arduinos use a cheaper USB controller comparing to "genuino"*
 
 ### **Hardware requirements:**
-###### The code has been designed to be plugable, meaning there is a minimal hardware configuration one can start with if certain features are not something of interest, next to the hardware component there will be anotated whether its a [BASE] or [EXT] functionality component type
+***
+**The code has been designed to be plugable, meaning there is a minimal hardware configuration one can start with if certain features are not something of interest, next to the hardware component there will be anotated whether its a [BASE] or [EXT] functionality component type**
+
 
 1. [Arduino Nano](https://bit.ly/3eXSfXZ)  **[BASE]**
     >*Be sure to buy the AT328 version, also if you're buying the mini usb version buy the cable from them, you'll save yourself a lot of problems.
@@ -43,15 +42,16 @@
  * [Heat shrink](https://bit.ly/2PQdnqt)
  * [Soldering iron](https://bit.ly/3tijlOI) - the one i bought for my soldering needs,  seems to do a great job
 
-
+***
  ## The housing for all of the above hardware has been designed and provided kindly by @LikeableBump and can be found on thingiverse by following the link below:
  
    [Gaggia Classic Arduino & Touchscreen Housing](https://www.thingiverse.com/thing:4949471)
-
+***
 ***!! WARNING !!***
 >*First and foremost please do not underestimate the danger of electricity or overestimate your ability to work around it, only start working on your machine while it's  completely disconnected from the mains power socket, also by agreeing to follow the below guide i cannot be deemed responsible for any of the damage you induce to your house appliances, yourself, your cat, friend or gold fish and it will be entirely your fault!*
 
-# Assembling #
+### Assembling
+***
 First we need to understand what goes where, the schematics aren't really rocket science but for someone who's never disasembled or has no experience working with electrical circuits it might get confusing real fast so i will try to describe it as simple as possible yet limited by my vocabulary.
 First let's check the setup works as expected while outside the machine so you don't have it all installed and realise just afterwards it's not reading any temperature because of a faulty component or the relay doesn't switch between the ON/OFF modes.
 
@@ -59,7 +59,8 @@ First let's check the setup works as expected while outside the machine so you d
 >
 >**Note 2 - the 5v/GND Arduino board pins will be shared between all the connected devices.**
 
-**BASE FUNCTIONALITY**
+### **BASE FUNCTIONALITY**
+***
 1. The first step will be connecting the MAX6675 module to the arduino board using the pins defined in the code, you can find them defined at the top of the .ino file.
 
     MAX6675  |  Arduino
@@ -108,8 +109,8 @@ First let's check the setup works as expected while outside the machine so you d
 **At this point if all the above works as expected you're ready to install it all inside the machine, for this we'll need to prepare some splitters that we'll use to connect to the Gaggia internals without introducing any permanent modifications so in the event of a desire to revert to stock it's a few disconnects away!**
 
 
-**EXTENDED FUNCTIONALITY**
-
+### **EXTENDED FUNCTIONALITY**
+***
 1. Adding the ACS712 hall current sensor is quite straight forward
 
     ACS712  |  Arduino
@@ -132,12 +133,12 @@ First let's check the setup works as expected while outside the machine so you d
    **Dimmer high voltage circuit control ports will act as a passthrough for the pump positive circuit wire**
 
 
-### Now i won't be explaining every single detail, as always with such projects common sense should be applied at all times, it's expected people doing such sort of modifications will have some basic understanding. ###
+**Now i won't be explaining every single detail, as always with such projects common sense should be applied at all times, it's expected people doing such sort of modifications will have some basic understanding.**
 
 >*AGAIN!!! Tripple check your machine is disconnected from any power sources, even better just pull the power cable out of it !*
 
 #### BASE FUNCTIONALITY
-
+***
 1. Take off the top cover by unscrewing the 2 top screws, you should be able to see smth similar to the below image minus the SSR relay:
 <img src="https://db3pap006files.storage.live.com/y4m4pob4r1pDtjBPqIyA-dqHOH_eZDJaf6W2dYdHlIh8G8OWusXig9WUKOA-iBCk2QRN-lL3ajrWDDUBASx_frpWqz_2z1dxeAnksAKKysKqL-eXE9PVRYeA2SdmS_DSkAA3TJ5ZVe3ybpkLYV0-PDKLjEhxNZluA_UX8ektw8kGW4PXKQeQU-UUJtjuaDSYKsG?width=3496&height=4656&cropmode=none" width="769" height="1024" />
 
@@ -157,6 +158,7 @@ First let's check the setup works as expected while outside the machine so you d
 <img src="https://db3pap006files.storage.live.com/y4m3ZmhHEobr2VPen1wScEO8AMLiaOVfWjsnW8Aw4645PaRXerrLpV8iZmZjzU88KDPmKEfPXbUBqYhn6ejVOfXIB7hgucmljyOLL54tqWKUahFoqnYEf2rBh0TRXjFEtzAvptdT3W8nSTzc96sfvD8hcK-pQEeEaYaLaq4gpNaKyXdWQtETpPtrzpMd1mLzuyb?width=2584&height=2140&cropmode=none" width="769" height="769" /> 
 
 So you end up having them connected like this:
+
 <img src="https://db3pap006files.storage.live.com/y4m5HfjPvkFSOtSm8gkTJJ4saqEw8dcB1no2eoaHcDZjYD9OV95tBnrG8tqtRuOcor7aFZrIRw7167k4QGMUneOPATitBFctkgdklxWOohMyBir3zLdm9fkAnTQW8TquTZouRh9rzKSC0t5bkerK1g8AzlFYTfuZoDPQ3juFiOJ19JKiL6VpODn40Z1q8JwVpGy?width=2625&height=2831&cropmode=none" width="769" height="769" />
 
 7. Prepare 2 more 10cm cables( also colour coded accordingly) which should be crimpled with M/F spade connectors at each end, the female end will go in Gaggia's front panel and the male end will go to the female end of the previously prepared(2) splitters, as in the below:
@@ -172,7 +174,7 @@ So you end up having them connected like this:
 
 
 #### EXTENDED FUNCTIONALITY
-
+***
 1. While installing the ACS712 Hall current sensor please note in the photo below the way the sensor faces the camera and how the cable passthrough is done with the cable originall connected to the middle slot front panel brew button (1), it's a short cable connecting the brew button with the steam button, we leave it connected to the steam button but the end which was connected to the middle slot of the brew button connects now to the top port of the ACS712 board (1) and then the exit(2) port of the ACS712 board  feeds a cable to the original front panel brew button position.
 
 >**!It is important to conect the cables properly as the sensor has a polarity and when incorrectly connected outputs a negative value**
