@@ -19,10 +19,6 @@
 - [ ] Tray integrated load cells - WIP ~55%
 - [ ] Saving/Loading profiles
 
->Notes:
->* Pressure:
->     * It is expected your OPV has been tuned to 9bar by default.
-
 # Mod in operation:
 [![Video](https://img.youtube.com/vi/hpxB1Q6AFkY/maxresdefault.jpg)](https://www.youtube.com/watch?v=hpxB1Q6AFkY)
 
