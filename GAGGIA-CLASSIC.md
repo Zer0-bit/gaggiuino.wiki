@@ -50,7 +50,7 @@
     * [Fitting - 6mm/PE](https://www.aliexpress.com/item/4001338085412.html)
     * [Hose - 6x4 - 1 meter](https://www.aliexpress.com/item/4000383354010.html)
  
-### Housing variants designed by the redditor [/u/LikeableBump1](https://www.reddit.com/r/gaggiaclassic/comments/phzyis/gaggia_with_arduino_pid_in_3d_printed_case/):
+### Housing variants:
  * [Gaggiuino v1](https://www.thingiverse.com/thing:4949471)
  * [Gaggiuino v2](https://www.thingiverse.com/thing:5236286)
 
@@ -58,13 +58,11 @@
 * [DB15 D-SUB connectors, male and female](https://www.aliexpress.com/item/1005002650762015.html?spm=a2g0o.productlist.0.0.6f0a1b50CsSmjP&algo_pvid=8cc51e0e-429a-4d9b-a99b-d6d059ebf29b&aem_p4p_detail=202109282059464734316742000220004860154&algo_exp_id=8cc51e0e-429a-4d9b-a99b-d6d059ebf29b-14&pdp_ext_f=%7B%22sku_id%22%3A%2212000021558768022%22%7D)
     >*These are used as a disconnectable pass-through to get the data and power cables through the back of the machine case. The 3d files include custom housings for these connectors. There will need to be 2 or 3 of the vertical "slats" cut out of the cooling vents on the machine case back to make these fit. Make sure you purchase both male and female DB15 connectors.*
 
-**Optional:**
- * [Heat shrink](https://bit.ly/2PQdnqt)
- * Soldering iron
 
 ### Schematics & diagrams:
 **Schematics:**
 * [GAGGIA Classic](schematics/gc-schematics.png)
+
 **Diagrams:**
 * [GAGGIA Classic](schematics/GC-CONNECTIONS-DIAGRAM.png)
 ***
