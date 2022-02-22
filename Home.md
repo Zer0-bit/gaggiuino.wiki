@@ -1,5 +1,8 @@
 **_Total estimated install time will be based on understanding and experience._**
 
+**_Documentation contributors:_**
+* [mr.toor](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+* [Samir Kouider](https://github.com/samirkouider)
 # Features / Completeness 
 
 - [x] [Housing](https://www.thingiverse.com/thing:4949471) - **credits** [![I'm on Reddit](https://img.shields.io/reddit/user-karma/combined/LikeableBump1?style=social)](https://www.reddit.com/user/LikeableBump1 "I'm on Reddit")
