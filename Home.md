@@ -64,7 +64,7 @@
 
 Below is a pic of the mod with all the components excluding the pressure transducer and load cells.
 
-<img src="https://user-images.githubusercontent.com/53577819/154987765-a7e13895-e669-41cf-925c-8b7895a8d6cc.jpg" width="600" height="450">
+![image](https://user-images.githubusercontent.com/53577819/154987765-a7e13895-e669-41cf-925c-8b7895a8d6cc.jpg)
 
 ## Initial
 > * Purchase the parts listed, from Ali and expect a wait of 21 days. Any parts purchased anywhere else are done so at your own risk (they've not been tested).
