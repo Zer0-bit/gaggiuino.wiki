@@ -1,27 +1,7 @@
 
 ## **REQUIREMENTS**
 
-### **Software requirements:**
-1. [Arduino IDE](https://www.arduino.cc/en/software)
-    >*Needed to upload the code ".ino" to the arduino ROM*
-
-
-   **Libraries to [add](https://www.arduino.cc/en/Guide/Libraries?setlang=en):**
-   
-         Library manager:
-          - Easy Nextion Library
-          - MAX6675 by Adafruit
-
-         External libraries:
-          - RBDDimmer > https://github.com/RobotDynOfficial/RBDDimmer
-
-
-2. [Nextion Editor](https://nextion.tech/nextion-editor/)
-    >*Only necessary if planning on editing the ".HMI" file to ammend the LCD functionality*
-3. [CH340 USB Driver](http://www.wch-ic.com/downloads/CH341SER_ZIP.html)
-    >*USB driver so your system recognizes the Arduino clone board, let's say i have found this the hard way as apparetly the majority of cloned arduinos use a cheaper USB controller comparing to "genuino"*
-
-### **Hardware requirements:**
+### **BOM:**
 ***The code has been designed to be plugable, meaning there is a minimal hardware configuration one can start with if certain features are not something of interest, it's all appropriately split under "BASE" or "EXTENDED" functionality (see bellow).***
 
 #### **BASE FUNCTIONALITY** 
@@ -42,14 +22,32 @@
 #### **EXTENDED FUNCTIONALITY**
 ***
 * [RobotDYN dimmer module - Dimmer 4A-400V ](https://bit.ly/3xhTwQy)
-* Brew detection
-  * **Gaggia Classic -** [1-Bit AC 220V Optocoupler](https://www.aliexpress.com/item/1005003228104606.html)
- * [Pressure sensor - 0-1.2Mpa](https://www.aliexpress.com/item/4000756631924.html)
-  * **Gaggia Classic (pre 2015 versions):**
-    * [Fitting - 6-02/PCF ](https://www.aliexpress.com/item/4001338642124.html)
-    * [Fitting - 6mm/PE](https://www.aliexpress.com/item/4001338085412.html)
-    * [Hose - 6x4 - 1 meter](https://www.aliexpress.com/item/4000383354010.html)
+* [1-Bit AC 220V Optocoupler](https://www.aliexpress.com/item/1005003228104606.html)
+* [Pressure sensor - 0-1.2Mpa](https://www.aliexpress.com/item/4000756631924.html)
+  * [Fitting - 6-02/PCF ](https://www.aliexpress.com/item/4001338642124.html)
+  * [Fitting - 6mm/PE](https://www.aliexpress.com/item/4001338085412.html)
+  * [Hose - 6x4 - 1 meter](https://www.aliexpress.com/item/4000383354010.html)
  
+### **Software requirements:**
+1. [Arduino IDE](https://www.arduino.cc/en/software)
+    >*Needed to upload the code ".ino" to the arduino ROM*
+
+
+   **Libraries to [add](https://www.arduino.cc/en/Guide/Libraries?setlang=en):**
+   
+         Library manager:
+          - Easy Nextion Library
+          - MAX6675 by Adafruit
+
+         External libraries:
+          - PSM > https://github.com/banoz/PSM.Library
+
+
+2. [Nextion Editor](https://nextion.tech/nextion-editor/)
+    >*Only necessary if planning on editing the ".HMI" file to ammend the LCD functionality*
+3. [CH340 USB Driver](http://www.wch-ic.com/downloads/CH341SER_ZIP.html)
+    >*USB driver so your system recognizes the Arduino clone board, let's say i have found this the hard way as apparetly the majority of cloned arduinos use a cheaper USB controller comparing to "genuino"*
+
 ### Housing variants:
  * [Gaggiuino v1](https://www.thingiverse.com/thing:4949471)
  * [Gaggiuino v2](https://www.thingiverse.com/thing:5236286)
@@ -70,7 +68,7 @@
 >*First and foremost please do not underestimate the danger of electricity or overestimate your ability to work around it. Only start working on your machine while it's  completely disconnected from the mains power socket, also by agreeing to follow the below guide I cannot be deemed responsible for any of the damage you induce to your house appliances, yourself, your cat, friend or gold fish and it will be entirely your fault!*
 
 ## Assembling
-First we need to understand what goes where. The schematics aren't really rocket science but for someone who's never disasembled or has no experience working with electrical circuits it might get confusing really fast so I will try to describe it as simple as possible yet limited by my vocabulary.
+First we need to understand what goes where. The schematics aren't really rocket science but for someone who's never disassembled or has no experience working with electrical circuits it might get confusing really fast so I will try to describe it as simple as possible yet limited by my vocabulary.
 First let's check that the setup works as expected while outside the machine so you don't have it all installed and realise just afterwards it's not reading any temperature because of a faulty component or the relay doesn't switch between the ON/OFF modes.
 
 >**Note 1 - no permanent connections are needed during testing so no soldering needed for now.**
