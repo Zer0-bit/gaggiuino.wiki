@@ -12,7 +12,7 @@
           - MAX6675 by Adafruit
 
          External libraries:
-          - RBDDimmer > https://github.com/RobotDynOfficial/RBDDimmer
+          - PSM > https://github.com/banoz/PSM.Library
 
 
 2. [Nextion Editor](https://nextion.tech/nextion-editor/)
