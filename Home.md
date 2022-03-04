@@ -19,7 +19,7 @@
 - [x] Descale program
 - [x] Brew start sense
 - [x] Auto shot timer
-- [ ] Tray integrated load cells - WIP ~55%
+- [ ] Tray integrated load cells - WIP ~90%
 - [ ] Saving/Loading profiles
 
 # Mod in operation:
