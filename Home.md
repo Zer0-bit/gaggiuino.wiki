@@ -50,10 +50,9 @@
 * **9bar** OPV: 
 > This can be done either by purchasing the 9bar spring or cutting down the original until you get 9bar reading from a pressure gauge.
 
-* Region Power:
-> Select your regional power setting, this is needed so the code loads the correct pump calibration array.
-
 * Deprecations:
+  * Region Power:
+  > Select your regional power setting, this is needed so the code loads the correct pump calibration array.
   * **ACS712**
   > As of **release-0.2.3** the hall effect sensor was deprecated due to it's unstable work and configuration complexity, it is highly recommended to update to the optocoupler board that took it's place as not doing that means being stuck on **realeas-0.2.2** feature set.
 
