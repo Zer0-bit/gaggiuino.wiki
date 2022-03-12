@@ -7,19 +7,15 @@
 
 - [x] [Housing](https://www.thingiverse.com/thing:4949471) - **credits** [![I'm on Reddit](https://img.shields.io/reddit/user-karma/combined/LikeableBump1?style=social)](https://www.reddit.com/user/LikeableBump1 "I'm on Reddit")
 - [x] UI/UX - **credits** [![I'm on Reddit](https://img.shields.io/reddit/user-karma/combined/different-wishbone81?style=social)](https://www.reddit.com/user/different-wishbone81 "I'm on Reddit")
-- [x] Temp control
-- [x] Steam control and alerting
-- [x] Preinfusion
-- [x] Realtime pressure feedback
-- [x] Pressure profiling (realtime feedback loop)
+- [x] Brew/Steam temp control
+- [x] Pre-infusion
+- [x] Pressure profiling (real time feedback loop)
 - [x] Manual pressure control
-- [x] Graphing shot stats
-- [x] Realtime values update
-- [x] Saving selected values
+- [x] Shot timer
+- [x] Graphing
+- [x] Realtime values update/save
 - [x] Descale program
-- [x] Brew start sense
-- [x] Auto shot timer
-- [ ] Tray integrated load cells - WIP ~90%
+- [ ] Scales(water tray integrated) - WIP ~90%
 - [ ] Saving/Loading profiles
 
 # Mod in operation:
