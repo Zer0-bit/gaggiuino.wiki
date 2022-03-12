@@ -157,15 +157,15 @@ Note: Uploading won't work with the LCD connected
 1. Download/Install [Arduino IDE](https://www.arduino.cc/en/software)
 2. Download/Install [CH340 USB Driver](http://www.wch-ic.com/downloads/CH341SER_ZIP.html)
 3. Download the latest version of Gaggiuino from the GitHub main repository.  Copy the unzipped files to an easily accessible location
-4. Add Standard Libraries:
+4. Add Libraries:
 * Click Sketch\Include Libraries\Manage Libraries
 * Type in the Library name and install most recent version
 * Install 2 Libraries:
-* * Easy Nextion Library
-* * MAX6675 by Ada-fruit
+  * Easy Nextion Library
+  * MAX6675 by Ada-fruit
 5. Add External Libraries:
 * Download Library Zip Files:
-* * [RBD Dimmer](https://github.com/RobotDynOfficial/RBDDimmer)
+  * PSM
 **Files must be unzipped** to the Arduino Library folder (default path is located in your local documents folder.  You should see the added libraries from step 4 here as well.)
 6. Open Gaggiuino.ino (located in Gaggiuino folder from step 3). If prompted to create a sketch folder, press OK
 
