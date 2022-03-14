@@ -45,20 +45,11 @@
          flush - 20s x5 at 1 bar
          idle  - 5min at 0 bar
 
-# **PROJECT REQUIREMENTS**
-
-* **9bar** OPV: 
-> This can be done either by purchasing the 9bar spring or cutting down the original until you get 9bar reading from a pressure gauge.
-
-* Deprecations:
-  * Region Power:
-  > Select your regional power setting, this is needed so the code loads the correct pump calibration array.
-  * **ACS712**
-  > As of **release-0.2.3** the hall effect sensor was deprecated due to it's unstable work and configuration complexity, it is highly recommended to update to the optocoupler board that took it's place as not doing that means being stuck on **realeas-0.2.2** feature set.
-
-Below is a pic of the mod with all the components excluding the pressure transducer and load cells.
-
-![image](https://user-images.githubusercontent.com/53577819/154987765-a7e13895-e669-41cf-925c-8b7895a8d6cc.jpg)
+# **Deprecations:**
+* Region Power:
+> Regional power setting used in conjunction with PWM and not needed anymore due to switching the pump actuating approach, if PWM is preferred then **release-0.2.2** is the one to stay on.
+* **ACS712**
+> As of **release-0.2.3** the hall effect sensor was deprecated due to it's unstable work and configuration complexity, it is highly recommended to update to the optocoupler board that took it's place as not doing that means being stuck on **realeas-0.2.2** feature set.
 
 # TIMELINE
 ## Initial
