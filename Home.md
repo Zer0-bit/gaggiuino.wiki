@@ -4,16 +4,18 @@
 * [mr.toor](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 * [Samir Kouider](https://github.com/samirkouider)
 # Features / Completeness 
-
-- [x] [Housing](https://www.thingiverse.com/thing:4949471) - **credits** [![I'm on Reddit](https://img.shields.io/reddit/user-karma/combined/LikeableBump1?style=social)](https://www.reddit.com/user/LikeableBump1 "I'm on Reddit")
-- [x] UI/UX - **credits** [![I'm on Reddit](https://img.shields.io/reddit/user-karma/combined/different-wishbone81?style=social)](https://www.reddit.com/user/different-wishbone81 "I'm on Reddit")
+**BASE:**
+- [x] Integrated Housings - **credits** [![I'm on Reddit](https://img.shields.io/reddit/user-karma/combined/LikeableBump1?style=social)](https://www.reddit.com/user/LikeableBump1 "I'm on Reddit")
+- [x] Customised UI/UX - **credits** [![I'm on Reddit](https://img.shields.io/reddit/user-karma/combined/different-wishbone81?style=social)](https://www.reddit.com/user/different-wishbone81 "I'm on Reddit")
 - [x] Brew/Steam temp control
-- [x] Pre-infusion
-- [x] Pressure profiling (real time feedback loop)
-- [x] Manual pressure control
 - [x] Shot timer
+- [x] Pre-infusion
 - [x] Graphing
 - [x] Realtime values update/save
+
+**EXTENDED:**
+- [x] Pressure profiling (real time feedback loop)
+- [x] Manual pressure control
 - [x] Descale program
 - [ ] Scales(water tray integrated) - WIP ~90%
 - [ ] Saving/Loading profiles
@@ -29,13 +31,13 @@
  * **M.C.DIV**     - sets the main cycle divider(aka non brew heating beahaviour), used in conjunction with HPWR
  * **B.C.DIV**     - sets the brew cycle divider
  * **Brew(Auto)**  - all pressure settings are following the bellow:
-   * PREINFUSION - enables preinfusion
+   * PREINFUSION - enables pre-infusion
      * Time       - sets the length of the PI phase
-     * Bar        - sets the max reacheable pressure for the PI phase
+     * Bar        - sets the max reachable pressure for the PI phase
      * Soak       - sets the length of the soaking(blooming) phase
    * P-PROFILING - enables AUTO pressure profiling mode
      * Start      - sets the desired starting point  of the PP phase, can be High->Low or Low->High.
-     * Finish     - sets the desired finish point of the PP pahse, same as above can be from High->Low or Low->High.
+     * Finish     - sets the desired finish point of the PP phase, same as above can be from High->Low or Low->High.
      * Hold       - sets the length of the PP hold period, if it's desired to maintain the "Start" pressure for a period of time before the pressure drop/raise is applied this is where it's done.
      * Length     - sets the length(aka speed) of the PP drop/raise behaviour, so one can change the pressure slow or fast if desired.
  * **Brew(Manual)** - allows for manual pressure control at brew time.
