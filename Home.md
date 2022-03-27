@@ -9,15 +9,15 @@
 - [x] Customised UI/UX - **credits** [![I'm on Reddit](https://img.shields.io/reddit/user-karma/combined/different-wishbone81?style=social)](https://www.reddit.com/user/different-wishbone81 "I'm on Reddit")
 - [x] Brew/Steam temp control
 - [x] Shot timer
-- [x] Pre-infusion
 - [x] Graphing
 - [x] Realtime values update/save
 
 **EXTENDED:**
-- [x] Pressure profiling (real time feedback loop)
+- [x] Pre-infusion
+- [x] Pressure profiling
 - [x] Manual pressure control
 - [x] Descale program
-- [ ] Scales(water tray integrated) - WIP ~90%
+- [ ] Integrated scales _>> WIP ~90%_
 - [ ] Saving/Loading profiles
 
 # Mod in operation:
