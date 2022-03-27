@@ -38,9 +38,12 @@
          Library manager:
           - Easy Nextion Library
           - MAX6675 by Adafruit
+          - TimerInterrupt_Generic
+
 
          External libraries:
           - PSM > https://github.com/banoz/PSM.Library
+          - HX711 > https://github.com/banoz/HX711
 
 
 2. [Nextion Editor](https://nextion.tech/nextion-editor/)
