@@ -52,7 +52,7 @@
 
 # **Deprecations:**
 * Region Power:
-> Regional power setting used in conjunction with PWM and not needed anymore due to switching the pump actuating approach, if PWM is preferred then **release-0.2.2** is the one to stay on.
+> Pump actuation was switched form PWM to PSM and as a result, if PWM is preferred then **release-0.2.2** is the one to stay on.
 * **ACS712**
 > As of **release-0.2.3** the hall effect sensor was deprecated due to it's unstable work and configuration complexity, it is highly recommended to update to the optocoupler board that took it's place as not doing that means being stuck on **realeas-0.2.2** feature set.
 
