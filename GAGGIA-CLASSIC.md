@@ -65,7 +65,8 @@
 * [GAGGIA Classic](https://github.com/Zer0-bit/gaggiuino/blob/release-0.2.3/schematics/gc-schematics.png)
 
 **Diagrams:**
-* [GAGGIA Classic](https://github.com/Zer0-bit/gaggiuino/blob/release-0.2.3/schematics/GC-CONNECTIONS-DIAGRAM.png)
+* [GAGGIA Classic](https://user-images.githubusercontent.com/42692077/160548957-88c93198-6d81-4081-8db6-552b6f6c5281.png)
+
 ***
 ***!! WARNING !!***
 >*First and foremost please do not underestimate the danger of electricity or overestimate your ability to work around it. Only start working on your machine while it's  completely disconnected from the mains power socket, also by agreeing to follow the below guide I cannot be deemed responsible for any of the damage you induce to your house appliances, yourself, your cat, friend or gold fish and it will be entirely your fault!*
