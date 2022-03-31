@@ -54,7 +54,7 @@ Power Supply (**CHOOSE ONE** of the methods below) - could use an old mobile cha
 * [RobotDYN dimmer module - Dimmer 4A-400V](https://bit.ly/3xhTwQy)
 * [Pressure sensor - 0-1.2Mpa](https://www.aliexpress.com/item/4000756631924.html)
 > * Hose - [4mm x 9mm](https://www.aliexpress.com/item/1005003157483270.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E)
-> * Sensor fitting options - [1/4” x 3/16” (Type 6)](https://a.aliexpress.com/_msluuJS)
+> * Sensor fitting options - [PLF x 6mm x 1/4](https://www.aliexpress.com/item/1005002302555525.html)
 > * T fitting - [5mm](https://a.aliexpress.com/_vcLoZM) - if hose with 4mm ID get 5mm brass T fitting
 > * Clamps - [100pcs and plier](https://www.aliexpress.com/item/1005003341137707.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E)
 > * PTFE aka Teflon aka plumbers tape for sealing fittings (cheaper to get from a local hardware store)
