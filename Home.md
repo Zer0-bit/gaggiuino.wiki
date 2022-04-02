@@ -21,7 +21,7 @@
 - [ ] Saving/Loading profiles
 - [ ] Web interface
 - [ ] OTA updates
-- [ ] Advanced flow/pressure control
+- [ ] Advanced Flow control
 
 # Mod in operation:
 [![Video](https://img.youtube.com/vi/hpxB1Q6AFkY/maxresdefault.jpg)](https://www.youtube.com/watch?v=hpxB1Q6AFkY)
