@@ -62,7 +62,7 @@
 
 ### Schematics & diagrams:
 **Schematics:**
-* [GAGGIA Classic](https://github.com/Zer0-bit/gaggiuino/blob/release-0.2.3/schematics/gc-schematics.png)
+* [GAGGIA Classic](https://user-images.githubusercontent.com/42692077/161397293-82df427a-2ac2-4226-bdc6-fa831a962265.png)
 
 **Diagrams:**
 * [GAGGIA Classic](https://user-images.githubusercontent.com/42692077/160548957-88c93198-6d81-4081-8db6-552b6f6c5281.png)
