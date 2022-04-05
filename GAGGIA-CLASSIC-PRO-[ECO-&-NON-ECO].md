@@ -284,11 +284,6 @@ Please see some examples of known differences but really you should be testing w
 <img src="https://user-images.githubusercontent.com/53577819/154988901-b79270da-5bb3-4507-9ef2-57bf2e791d77.JPG" width="600" height="450">
 
 
-**KNOWN - NON-ECO - US piggyback locations non-schematics:**
-
-<img src="https://user-images.githubusercontent.com/53577819/154988927-d43f1292-3b43-42cb-89cd-fa457aeb1a26.jpg" width="600" height="450">
-
-
 Prepare 2 more cables with the below spec:
 1. Black, 18/20AWG, about 15cm, female end, exposed end
 2. Red, 18/20AWG, about 15cm, female end, exposed end
