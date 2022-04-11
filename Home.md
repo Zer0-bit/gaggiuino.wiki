@@ -51,8 +51,9 @@
          idle  - 5min at 0 bar
 
 # **Deprecations:**
-* Region Power:
-> Pump actuation was switched form PWM to PSM and as a result, if PWM is preferred then **release-0.2.2** is the one to stay on.
+* Pressure control:
+> Pump actuation was switched form PWM to PSM and as a result, if PWM is preferred then **release-0.2.2** is the one to stay on. Static pressure control is only possible by using PWM as a result if there are no pressure sensing devices installed it's advised to stay on PWM. 
+
 * **ACS712**
 > As of **release-0.2.3** the hall effect sensor was deprecated due to it's unstable work and configuration complexity, it is highly recommended to update to the optocoupler board that took it's place as not doing that means being stuck on **realeas-0.2.2** feature set.
 
