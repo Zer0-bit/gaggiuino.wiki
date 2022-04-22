@@ -23,7 +23,7 @@
 - [ ] OTA updates
 - [ ] Advanced Flow control
 
-# Mod in operation:
+# Community speaks:
 [![Video](https://img.youtube.com/vi/EyqDusU_KMc/maxresdefault.jpg)](https://www.youtube.com/watch?v=EyqDusU_KMc)
 
 ***USAGE:***
