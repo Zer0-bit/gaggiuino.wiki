@@ -24,7 +24,7 @@
 - [ ] Advanced Flow control
 
 # Mod in operation:
-[![Video](https://img.youtube.com/vi/hpxB1Q6AFkY/maxresdefault.jpg)](https://www.youtube.com/watch?v=hpxB1Q6AFkY)
+[![Video](https://img.youtube.com/vi/EyqDusU_KMc/maxresdefault.jpg)](https://www.youtube.com/watch?v=EyqDusU_KMc)
 
 ***USAGE:***
 
