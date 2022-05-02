@@ -58,7 +58,6 @@ Power Supply (**CHOOSE ONE** of the methods below) - could use an old mobile cha
 > * T fitting - [5mm](https://a.aliexpress.com/_vcLoZM) - if hose with 4mm ID get 5mm brass T fitting
 > * Clamps - [100pcs and plier](https://www.aliexpress.com/item/1005003341137707.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E)
 > * PTFE aka Teflon aka plumbers tape for sealing fittings (cheaper to get from a local hardware store)
-* [HX711 AND 500g Load Cells](https://www.aliexpress.com/item/32670225988.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E4) - _**TWO OF EACH**_
 
 ## 1.3 Tools
 List of **suggested** tools you're going to need for the complete install.
