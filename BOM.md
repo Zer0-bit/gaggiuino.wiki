@@ -30,7 +30,7 @@
 
 
 
-### **Housing variants:**
+#### **Housing variants:**
  * [Gaggiuino v1](https://www.thingiverse.com/thing:4949471)
  * [Gaggiuino v2](https://www.thingiverse.com/thing:5236286)
 
