@@ -1,33 +1,5 @@
 
-## **REQUIREMENTS**
-
-### **BOM:**
-***The code has been designed to be plugable, meaning there is a minimal hardware configuration one can start with if certain features are not something of interest, it's all appropriately split under "BASE" or "EXTENDED" functionality (see bellow).***
-
-#### **BASE FUNCTIONALITY** 
-***
-* [Arduino Nano AT328](https://bit.ly/3eXSfXZ)
-  * [Arduino Nano expansion board](https://www.aliexpress.com/item/32831772475.html?spm=a2g0o.store_pc_allProduct.8148356.21.7ed173b9bTMew3)
-* [2.4" Nextion LCD](https://bit.ly/3CAUzPj)
-* [MAX6675 thermocouple](https://bit.ly/3ejTUIj) 
-* [C-M4 screw K-Type thermocouple sensor](https://bit.ly/3nP1WMm)
-* [40DA SSR Relay](https://bit.ly/33g1Pjr)
-* [Thermo-resistant cables AWG15 and AWG20 ( 1m black/red ) and AWG26 ( 5m black/red/yellow/blue )](https://bit.ly/3tjSQbI)
-* [Spade connectors M/F 6.3mm](https://bit.ly/2Sjrkhu)
-* Power Supply (multiple options provided choose what fits your needs):
-  * [5v AC Adaptor](https://bit.ly/3jWSrKa) 
-  * [12v Power Supply](https://www.aliexpress.com/item/33012749903.html) and [12v to 5v stepdown](https://www.aliexpress.com/item/1005001821783419.html) (these two should only be used together)
- >*It's recommended to power the arduino board using  12V 1000mA power supply and the stepdown convertor.*
-
-#### **EXTENDED FUNCTIONALITY**
-***
-* [RobotDYN dimmer module - Dimmer 4A-400V ](https://bit.ly/3xhTwQy)
-* [1-Bit AC 220V Optocoupler](https://www.aliexpress.com/item/1005003228104606.html)
-* [Pressure sensor - 0-1.2Mpa](https://www.aliexpress.com/item/4000756631924.html)
-  * [Fitting - 6-02/PCF ](https://www.aliexpress.com/item/4001338642124.html)
-  * [Fitting - 6mm/PE](https://www.aliexpress.com/item/4001338085412.html)
-  * [Hose - 6x4 - 1 meter](https://www.aliexpress.com/item/4000383354010.html)
- 
+## **REQUIREMENTS** 
 ### **Software requirements:**
 1. [Arduino IDE](https://www.arduino.cc/en/software)
     >*Needed to upload the code ".ino" to the arduino ROM*
@@ -50,14 +22,6 @@
     >*Only necessary if planning on editing the ".HMI" file to ammend the LCD functionality*
 3. [CH340 USB Driver](http://www.wch-ic.com/downloads/CH341SER_ZIP.html)
     >*USB driver so your system recognizes the Arduino clone board, let's say i have found this the hard way as apparetly the majority of cloned arduinos use a cheaper USB controller comparing to "genuino"*
-
-### Housing variants:
- * [Gaggiuino v1](https://www.thingiverse.com/thing:4949471)
- * [Gaggiuino v2](https://www.thingiverse.com/thing:5236286)
-
-**Optional additional parts to use with the V1 housing type:**
-* [DB15 D-SUB connectors, male and female](https://www.aliexpress.com/item/1005002650762015.html?spm=a2g0o.productlist.0.0.6f0a1b50CsSmjP&algo_pvid=8cc51e0e-429a-4d9b-a99b-d6d059ebf29b&aem_p4p_detail=202109282059464734316742000220004860154&algo_exp_id=8cc51e0e-429a-4d9b-a99b-d6d059ebf29b-14&pdp_ext_f=%7B%22sku_id%22%3A%2212000021558768022%22%7D)
-    >*These are used as a disconnectable pass-through to get the data and power cables through the back of the machine case. The 3d files include custom housings for these connectors. There will need to be 2 or 3 of the vertical "slats" cut out of the cooling vents on the machine case back to make these fit. Make sure you purchase both male and female DB15 connectors.*
 
 
 ### Schematics & diagrams:
