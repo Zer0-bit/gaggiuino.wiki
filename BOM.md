@@ -10,7 +10,7 @@
 * [40DA SSR Relay](https://bit.ly/33g1Pjr)
 * [Thermo-resistant cables AWG15 and AWG20 ( 1m black/red ) and AWG26 ( 5m black/red/yellow/blue )](https://bit.ly/3tjSQbI)
 * [Spade connectors M/F 6.3mm](https://bit.ly/2Sjrkhu)
-* Power Supply (multiple options provided choose what fits your needs):
+* Power Supply:
   * [12v Power Supply](https://www.aliexpress.com/item/33012749903.html) and [12v to 5v stepdown](https://www.aliexpress.com/item/1005001821783419.html) (these two should only be used together)
 
 #### **EXTENDED FUNCTIONALITY**
