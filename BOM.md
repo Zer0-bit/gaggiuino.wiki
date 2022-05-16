@@ -17,12 +17,12 @@
 ***
 * [RobotDYN dimmer module - Dimmer 4A-400V ](https://bit.ly/3xhTwQy)
 * [Pressure sensor - 0-1.2Mpa](https://www.aliexpress.com/item/4000756631924.html)
-* **GC specific**
+* **GC specific:**
   * [Fitting - 6-02/PCF ](https://www.aliexpress.com/item/4001338642124.html)
   * [Transducer Fitting - 6mm/PE](https://www.aliexpress.com/item/4001338085412.html)
   * [Hose - 6x4 - 1 meter](https://www.aliexpress.com/item/4000383354010.html)
   * [1-Bit AC 220V Optocoupler](https://www.aliexpress.com/item/1005003228104606.html)
-* **GCP specific fittings**
+* **GCP specific:**
   * [Hose - 4mm x 9mm](https://www.aliexpress.com/item/1005003157483270.html)
   * [Transducer Fitting - 6mm x 1/4](https://www.aliexpress.com/item/33059380672.html)
   * [T-fitting - 6mm](https://www.aliexpress.com/item/1005002749996345.html)
