@@ -21,69 +21,6 @@
 3. [CH340 USB Driver](http://www.wch-ic.com/downloads/CH341SER_ZIP.html)
     >*USB driver so your system recognizes the Arduino clone board, let's say i have found this the hard way as apparetly the majority of cloned arduinos use a cheaper USB controller comparing to "genuino"*
 
-## 1.2 Hardware Requirements
-***The code has been designed to be plugable, meaning there is a minimal hardware configuration one can start with if certain features are not something of interest, it's all appropriately split under "BASE" or "EXTENDED" functionality (see bellow).***
-
-
-### **Base Parts** 
-* [Arduino Nano AT328](https://www.aliexpress.com/item/4000903444456.html?spm=a2g0s.8937460.0.0.30012e0enAx90o) - (Welded with Cable)
-> * [Arduino Nano Expansion board](https://www.aliexpress.com/item/1005003677441375.html?spm=a2g0s.8937460.0.0.30012e0enAx90o)
-* [2.4" Nextion LCD](https://bit.ly/3CAUzPj) - NX3224F024
-* [MAX6675 thermocouple](https://bit.ly/3ejTUIj) - this is just for the board
-* [C-M4 screw K-Type thermocouple sensor](https://bit.ly/3nP1WMm) - this is what will be used with the MAX6675 board and replacement of the one on the machine
-* [40DA SSR Relay](https://bit.ly/33g1Pjr)
-
-* [Thermo-resistant cables](https://bit.ly/3tjSQbI) (all of below):
-> * AWG15, 1m, black AND red
-> * AWG20, 1m, black AND red
-> * AWG26, 5m, black, red, yellow, blue, green, purple AND white
-* Spade connectors - [Male AND Female 6.3mm](https://bit.ly/2Sjrkhu)
-* [Heat-shrink](https://bit.ly/2PQdnqt)
-
-Check through the discord for any additional cable management parts you may like
-
-Power Supply (**CHOOSE ONE** of the methods below) - could use an old mobile charger if it is above 1.5A
-* [5v 2A power supply](https://www.aliexpress.com/item/33012749903.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E4) - **_Preferred method_**
-* [5v AC Adaptor](https://bit.ly/3jWSrKa)
-* If you get this [12v Power Supply](https://www.aliexpress.com/item/33012749903.html) you need the following: 
-> * [12v to 5v stepdown USB output](https://www.aliexpress.com/item/32525175131.html) 
-
-***
-
-### **Extended Parts**
-* [RobotDYN dimmer module - Dimmer 4A-400V](https://bit.ly/3xhTwQy)
-* [Pressure sensor - 0-1.2Mpa](https://www.aliexpress.com/item/4000756631924.html)
-> * Hose - [4mm x 9mm](https://www.aliexpress.com/item/1005003157483270.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E)
-> * Sensor fitting options - [6mm x 1/4](https://www.aliexpress.com/item/33059380672.html)
-> * T fitting - [6mm](https://www.aliexpress.com/item/1005002749996345.html)
-> * Clamps - [100pcs and plier](https://www.aliexpress.com/item/1005003341137707.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E)
-> * PTFE aka Teflon aka plumbers tape for sealing fittings (cheaper to get from a local hardware store)
-
-## 1.3 Tools
-List of **suggested** tools you're going to need for the complete install.
-* Heat gun
-* Set of screwdrivers
-* Multi-meter
-* [Soldering iron](https://bit.ly/3tijlOI)
-* [Wire strippers](https://www.aliexpress.com/item/1005003438703016.html?spm=a2g0o.productlist.0.0.b23d58d9dowJnZ&algo_pvid=bb9dd216-d8af-4a90-b854-e6f4ef3a7f14&algo_exp_id=bb9dd216-d8af-4a90-b854-e6f4ef3a7f14-7&pdp_ext_f=%7B%22sku_id%22%3A%2212000025793684332%22%7D&pdp_pi=-1%3B8.31%3B-1%3B-1%40salePrice%3BGBP%3Bsearch-mainSearch) (these come with additional features like wire cutting and crimping)
-* Crimpers (if your stripper doesn't have crimping)
-* Pliers (to help tighten the pressure sensor to the fitting)
-* Black insulation tape
-* Max 32GB microSD card
-* Thermal paste of your choice 
-
-
-## 1.4 3D Housing variants
-
-All variants have been designed by the redditor [/u/LikeableBump1](https://www.reddit.com/r/gaggiaclassic/comments/phzyis/gaggia_with_arduino_pid_in_3d_printed_case/):
- * [Gaggiuino v1](https://www.thingiverse.com/thing:4949471)
- * [Gaggiuino v2](https://www.thingiverse.com/thing:5236286)
-
-**Optional additional parts to use with the V1 housing type:**
-* [DB15 D-SUB connectors, male and female](https://www.aliexpress.com/item/1005002650762015.html?spm=a2g0o.productlist.0.0.6f0a1b50CsSmjP&algo_pvid=8cc51e0e-429a-4d9b-a99b-d6d059ebf29b&aem_p4p_detail=202109282059464734316742000220004860154&algo_exp_id=8cc51e0e-429a-4d9b-a99b-d6d059ebf29b-14&pdp_ext_f=%7B%22sku_id%22%3A%2212000021558768022%22%7D)
-    >*These are used as a disconnectable pass-through to get the data and power cables through the back of the machine case. The 3d files include custom housings for these connectors. There will need to be 2 or 3 of the vertical "slats" cut out of the cooling vents on the machine case back to make these fit. Make sure you purchase both male and female DB15 connectors.*
-
-*** 
 
 # 2.0.0 TEST INSTALL
 We are not installing inside the machine yet and we are doing minimal soldering at this point. We just want to test as much as we can to make sure we've not got any duds from a base functionality point of view.
