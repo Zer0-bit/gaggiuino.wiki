@@ -11,7 +11,7 @@
 * [Thermo-resistant cables AWG15 and AWG20 ( 1m black/red ) and AWG26 ( 5m black/red/yellow/blue )](https://bit.ly/3tjSQbI)
 * [Spade connectors M/F 6.3mm](https://bit.ly/2Sjrkhu)
 * Power Supply:
-  * [12v/1A Power Supply](https://www.aliexpress.com/item/33012749903.html) and [12v to 5v stepdown](https://www.aliexpress.com/item/1005001821783419.html) (these two should only be used together)
+  * [12v/1A Power Supply](https://www.aliexpress.com/item/33012749903.html) and [12v to 5v stepdown](https://a.aliexpress.com/_uzaTiD) (these two should only be used together)
 
 #### **EXTENDED FUNCTIONALITY**
 ***
