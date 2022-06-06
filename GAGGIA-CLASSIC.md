@@ -95,16 +95,14 @@ First let's check that the setup works as expected while outside the machine so 
 
 **POWER DELIVERY RECOMMENDATION**
 
-*Method 1:*
->*If choosing to power the system using the AC adapter then the arduino board and all the connected componnents will receive power by the means of the regulated 5v the AC adapter delivers through the USB port.*
-
-*Method 2:*
->*If powering using the [ 12v ] power supply module + [ 5v ] stepdown convertor follow the bellow scheme:*
+>*Powering using the [ 12v ] power supply module + [ 5v ] stepdown convertor is the recommended way, follow the bellow scheme:*
 
    PS  |  Arduino
   -----|-----------
    5v  |   5v
   GND  |   GND
+
+_Powering all the arduino connected boards through the USB port is not recommended due to the low power capacity of the on-board voltage regulator, this will kill your arduino eventually you've been warned!_
 
 *** 
 **STEAM DETECTION**
