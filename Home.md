@@ -31,7 +31,7 @@
  * **BOILER**      - sets the desired temperature at the boiler level
  * **OFFSET**      - sets the offset value used to calculate the real water temperature
  * **HPWR**        - sets the relay start pulse length
- * **M.C.DIV**     - sets the main cycle divider(aka non brew heating beahaviour), used in conjunction with HPWR
+ * **M.C.DIV**     - sets the main cycle divider(aka non brew heating behaviour), used in conjunction with HPWR
  * **B.C.DIV**     - sets the brew cycle divider
  * **Brew(Auto)**  - all pressure settings are following the bellow:
    * PREINFUSION - enables pre-infusion
@@ -51,6 +51,8 @@
          idle  - 5min at 0 bar
 
 # **Deprecations:**
+* NANO Development:
+> Arduino NANO based development has reached EOL, if it's feature set is enough for your needs grab the code from [release-nano-final](https://github.com/Zer0-bit/gaggiuino/releases/tag/release-nano-final)
 * Pressure control:
 > Pump actuation was switched form PWM to PSM and as a result, if PWM is preferred then **release-0.2.2** is the one to stay on. Static pressure control is only possible by using PWM as a result if there are no pressure sensing devices installed it's advised to stay on PWM. 
 
