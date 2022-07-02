@@ -3,6 +3,7 @@
 **_Documentation contributors:_**
 * [mr.toor](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 * [Samir Kouider](https://github.com/samirkouider)
+
 # Features / Completeness 
 **BASE:**
 - [x] Integrated Housings - **credits** [![I'm on Reddit](https://img.shields.io/reddit/user-karma/combined/LikeableBump1?style=social)](https://www.reddit.com/user/LikeableBump1 "I'm on Reddit")
@@ -17,7 +18,7 @@
 - [x] Pressure profiling
 - [x] Manual pressure control
 - [x] Descale program
-- [ ] Integrated scales _>> WIP ~90%_
+- [x] Integrated scales
 - [ ] Saving/Loading profiles
 - [ ] Web interface
 - [ ] OTA updates
