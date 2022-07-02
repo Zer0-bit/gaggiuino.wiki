@@ -49,6 +49,8 @@
          flush - 10s x5 at 2bar
          flush - 20s x5 at 1 bar
          idle  - 5min at 0 bar
+_Descaling should be done with a blind basket in the pf and the pf locked in the group, steam valve open for the water to flow in a separate reservoir and water tank fully loaded with water mixed with descale solution._
+ 
 
 # **Deprecations:**
 * NANO Development:
